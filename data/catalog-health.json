@@ -1,6 +1,6 @@
 {
   "active": 283,
-  "checked_at_utc": "2026-11-16T12:47:20Z",
+  "checked_at_utc": "2026-11-23T14:42:28Z",
   "disabled": 111,
   "items": {
     "1 Million Eau de Toilette|Rabanne": {
@@ -934,7 +934,7 @@
     },
     "Ecrin Miss Dior Mini Miss En Edition Limitee|Dior": {
       "active": true,
-      "final_url": "https://www.dior.com/fr_fr/beauty/products/ecrin-miss-dior-mini-miss-en-edition-limitee-Y0000213.html",
+      "final_url": "https://www.dior.com/fr_fr/beauty/products/ecrin-miss-dior-mini-miss---edition-limitee-Y0000213.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/ecrin-miss-dior-mini-miss-en-edition-limitee-Y0000213.html",
       "url_status": 200
@@ -2249,14 +2249,14 @@
     },
     "Palette Du|Dior": {
       "active": true,
-      "final_url": "https://www.dior.com/fr_fr/beauty/products/palette-du-parfumeur-Y0000085.html",
+      "final_url": "https://www.dior.com/fr_fr/beauty/products/la-palette-du-parfumeur-Y0000085.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/palette-du-parfumeur-Y0000085.html",
       "url_status": 200
     },
     "Palette Florale Du|Dior": {
       "active": true,
-      "final_url": "https://www.dior.com/fr_fr/beauty/products/palette-florale-du-parfumeur-Y0000146.html",
+      "final_url": "https://www.dior.com/fr_fr/beauty/products/la-palette-florale-du-parfumeur-Y0000146.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/palette-florale-du-parfumeur-Y0000146.html",
       "url_status": 200
