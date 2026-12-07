@@ -1,6 +1,6 @@
 {
   "active": 283,
-  "checked_at_utc": "2026-11-30T15:30:13Z",
+  "checked_at_utc": "2026-12-07T15:26:41Z",
   "disabled": 111,
   "items": {
     "1 Million Eau de Toilette|Rabanne": {
@@ -970,7 +970,7 @@
     "Erba Pura|Xerjoff": {
       "active": true,
       "final_url": "https://www.xerjoff.com/products/erba-pura-eau-de-parfum",
-      "image_status": "repaired_from_official_page",
+      "image_status": "ok",
       "official_url": "https://www.xerjoff.com/products/erba-pura-eau-de-parfum",
       "url_status": 200
     },
