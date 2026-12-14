@@ -1,6 +1,6 @@
 {
   "active": 283,
-  "checked_at_utc": "2026-12-07T15:26:41Z",
+  "checked_at_utc": "2026-12-14T20:56:16Z",
   "disabled": 111,
   "items": {
     "1 Million Eau de Toilette|Rabanne": {
@@ -1921,7 +1921,7 @@
     "Lost Cherry|Tom Ford": {
       "active": true,
       "final_url": "https://www.tomfordbeauty.com/products/lost-cherry-eau-de-parfum",
-      "image_status": "ok",
+      "image_status": "repaired_from_official_page",
       "official_url": "https://www.tomfordbeauty.com/products/lost-cherry-eau-de-parfum",
       "url_status": 200
     },
@@ -2165,7 +2165,7 @@
     "Ombré Leather|Tom Ford": {
       "active": true,
       "final_url": "https://www.tomfordbeauty.com/products/ombre-leather-eau-de-parfum",
-      "image_status": "ok",
+      "image_status": "repaired_from_official_page",
       "official_url": "https://www.tomfordbeauty.com/products/ombre-leather-eau-de-parfum",
       "url_status": 200
     },
@@ -2243,7 +2243,7 @@
     "Oud Wood|Tom Ford": {
       "active": true,
       "final_url": "https://www.tomfordbeauty.com/products/oud-wood-eau-de-parfum",
-      "image_status": "ok",
+      "image_status": "repaired_from_official_page",
       "official_url": "https://www.tomfordbeauty.com/products/oud-wood-eau-de-parfum",
       "url_status": 200
     },
@@ -2665,7 +2665,7 @@
     "Tobacco Vanille|Tom Ford": {
       "active": true,
       "final_url": "https://www.tomfordbeauty.com/products/tobacco-vanille-eau-de-parfum",
-      "image_status": "ok",
+      "image_status": "repaired_from_official_page",
       "official_url": "https://www.tomfordbeauty.com/products/tobacco-vanille-eau-de-parfum",
       "url_status": 200
     },
