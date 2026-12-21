@@ -83,6 +83,10 @@
     "official_url": "https://www.antonio-banderas-perfumes.com/",
     "reason": "non_direct_official_url"
   },
+  "Bois d'Orange|Roger&Gallet": {
+    "official_url": "https://fr.roger-gallet.com/p/RG1004051WW/rg1004051ww-bois-d-orange-eau-parfumee-bienfaisante-30-ml",
+    "reason": "missing_or_broken_product_image"
+  },
   "Born in Roma Coral Fantasy Donna|Valentino": {
     "official_url": "https://www.valentino-beauty.fr/profumi/fragranze-femminili/born-in-roma-coral-fantasy/born-in-roma-coral-fantasy-donna/MPL01751.html",
     "reason": "missing_or_broken_product_image"
@@ -207,6 +211,10 @@
     "official_url": "https://britneyspearsbeauty.com/",
     "reason": "non_direct_official_url"
   },
+  "Fleur de Figuier|Roger&Gallet": {
+    "official_url": "https://fr.roger-gallet.com/p/RG1002021WW/rg1002021ww-fleur-de-figuier-eau-parfumee-bienfaisante-100-ml",
+    "reason": "missing_or_broken_product_image"
+  },
   "Flowerbomb Eau de Parfum|Viktor&Rolf": {
     "official_url": "https://www.viktor-rolf.com/products/flowerbomb-eau-de-parfum-50ml",
     "reason": "official_url_404"
@@ -229,6 +237,10 @@
   },
   "Gentleman Eau de Parfum Boisée|Givenchy": {
     "official_url": "https://www.givenchybeauty.com/fr/fr/p/gentleman-givenchy-F10100127.html",
+    "reason": "missing_or_broken_product_image"
+  },
+  "Gingembre Rouge Eau Parfumée Bienfaisante|Roger&Gallet": {
+    "official_url": "https://fr.roger-gallet.com/p/RG1003021WW/rg1003021ww-gingembre-rouge-eau-parfumee-bienfaisante-100-ml",
     "reason": "missing_or_broken_product_image"
   },
   "Green Tea|Elizabeth Arden": {

@@ -1,7 +1,7 @@
 {
-  "active": 283,
-  "checked_at_utc": "2026-12-14T20:56:16Z",
-  "disabled": 111,
+  "active": 280,
+  "checked_at_utc": "2026-12-21T11:52:16Z",
+  "disabled": 114,
   "items": {
     "1 Million Eau de Toilette|Rabanne": {
       "active": false,
@@ -154,7 +154,7 @@
       "final_url": "https://www.dior.com/fr_fr/beauty/products/ambre-elixir-precieux-Y0046430.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/ambre-elixir-precieux-Y0046430.html",
-      "url_status": 200
+      "url_status": 403
     },
     "Ambre Narguile|Hermès": {
       "active": true,
@@ -168,7 +168,7 @@
       "final_url": "https://www.dior.com/fr_fr/beauty/products/ambre-nuit-esprit-de-parfum-Y0997182.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/ambre-nuit-esprit-de-parfum-Y0997182.html",
-      "url_status": 200
+      "url_status": 403
     },
     "Amor Amor|Cacharel": {
       "active": false,
@@ -397,14 +397,14 @@
       "final_url": "https://www.dior.com/fr_fr/beauty/products/bois-dargent-esprit-de-parfum-Y0000089.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/bois-dargent-esprit-de-parfum-Y0000089.html",
-      "url_status": 200
+      "url_status": 403
     },
     "Bois Dargent|Dior": {
       "active": true,
       "final_url": "https://www.dior.com/fr_fr/beauty/products/bois-dargent-Y0959160.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/bois-dargent-Y0959160.html",
-      "url_status": 200
+      "url_status": 403
     },
     "Bois Des Iles Extrait Boise Ambre Epice|Chanel": {
       "active": true,
@@ -435,10 +435,11 @@
       "url_status": 200
     },
     "Bois d'Orange|Roger&Gallet": {
-      "active": true,
+      "active": false,
       "final_url": "https://fr.roger-gallet.com/p/RG1004051WW/rg1004051ww-bois-d-orange-eau-parfumee-bienfaisante-30-ml",
-      "image_status": "ok",
+      "image_status": "missing_or_broken",
       "official_url": "https://fr.roger-gallet.com/p/RG1004051WW/rg1004051ww-bois-d-orange-eau-parfumee-bienfaisante-30-ml",
+      "reason": "missing_or_broken_product_image",
       "url_status": 200
     },
     "Born in Roma Coral Fantasy Donna|Valentino": {
@@ -794,28 +795,28 @@
       "final_url": "https://www.dior.com/fr_fr/beauty/products/dior-addict-Y0291000.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/dior-addict-Y0291000.html",
-      "url_status": 200
+      "url_status": 403
     },
     "Dior Homme Cologne|Dior": {
       "active": true,
       "final_url": "https://www.dior.com/fr_fr/beauty/products/dior-homme-cologne-Y9190300.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/dior-homme-cologne-Y9190300.html",
-      "url_status": 200
+      "url_status": 403
     },
     "Dior Homme Intense|Dior": {
       "active": true,
       "final_url": "https://www.dior.com/fr_fr/beauty/products/dior-homme-intense-Y0479201.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/dior-homme-intense-Y0479201.html",
-      "url_status": 200
+      "url_status": 403
     },
     "Dior Homme|Dior": {
       "active": true,
       "final_url": "https://www.dior.com/fr_fr/beauty/products/dior-homme-eau-de-toilette-Y0996157.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/dior-homme-eau-de-toilette-Y0996157.html",
-      "url_status": 200
+      "url_status": 403
     },
     "Dior Hydra Life Eau Fraiche 2 En 1|Dior": {
       "active": false,
@@ -829,7 +830,7 @@
       "final_url": "https://www.dior.com/fr_fr/beauty/products/dioramour-Y0743427.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/dioramour-Y0743427.html",
-      "url_status": 200
+      "url_status": 403
     },
     "Do Son Eau de Parfum|Diptyque": {
       "active": true,
@@ -916,14 +917,14 @@
       "final_url": "https://www.dior.com/fr_fr/beauty/products/eau-sauvage-cologne-Y0997220.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/eau-sauvage-cologne-Y0997220.html",
-      "url_status": 200
+      "url_status": 403
     },
     "Eau Sauvage|Dior": {
       "active": true,
       "final_url": "https://www.dior.com/fr_fr/beauty/products/eau-sauvage-parfum-Y0896220.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/eau-sauvage-parfum-Y0896220.html",
-      "url_status": 200
+      "url_status": 403
     },
     "Eau des Merveilles|Hermès": {
       "active": true,
@@ -934,10 +935,10 @@
     },
     "Ecrin Miss Dior Mini Miss En Edition Limitee|Dior": {
       "active": true,
-      "final_url": "https://www.dior.com/fr_fr/beauty/products/ecrin-miss-dior-mini-miss---edition-limitee-Y0000213.html",
+      "final_url": "https://www.dior.com/fr_fr/beauty/products/ecrin-miss-dior-mini-miss-en-edition-limitee-Y0000213.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/ecrin-miss-dior-mini-miss-en-edition-limitee-Y0000213.html",
-      "url_status": 200
+      "url_status": 403
     },
     "Egoiste|Chanel": {
       "active": true,
@@ -1045,14 +1046,14 @@
       "final_url": "https://www.dior.com/fr_fr/beauty/products/fahrenheit-eau-de-toilette-Y0066001.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/fahrenheit-eau-de-toilette-Y0066001.html",
-      "url_status": 200
+      "url_status": 403
     },
     "Fahrenheit|Dior": {
       "active": true,
       "final_url": "https://www.dior.com/fr_fr/beauty/products/fahrenheit-parfum-Y0866230.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/fahrenheit-parfum-Y0866230.html",
-      "url_status": 200
+      "url_status": 403
     },
     "Fame Eau de Parfum|Rabanne": {
       "active": false,
@@ -1087,7 +1088,7 @@
       "final_url": "https://www.dior.com/fr_fr/beauty/products/flaconnier-esprit-de-parfum---edition-limitee-Y0000025.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/flaconnier-esprit-de-parfum---edition-limitee-Y0000025.html",
-      "url_status": 200
+      "url_status": 403
     },
     "Fleur de Cerisier|Adopt": {
       "active": true,
@@ -1097,10 +1098,11 @@
       "url_status": 200
     },
     "Fleur de Figuier|Roger&Gallet": {
-      "active": true,
+      "active": false,
       "final_url": "https://fr.roger-gallet.com/p/RG1002021WW/rg1002021ww-fleur-de-figuier-eau-parfumee-bienfaisante-100-ml",
-      "image_status": "ok",
+      "image_status": "missing_or_broken",
       "official_url": "https://fr.roger-gallet.com/p/RG1002021WW/rg1002021ww-fleur-de-figuier-eau-parfumee-bienfaisante-100-ml",
+      "reason": "missing_or_broken_product_image",
       "url_status": 200
     },
     "Fleur de Peau Eau de Parfum|Diptyque": {
@@ -1196,7 +1198,7 @@
       "image_status": "missing_or_broken",
       "official_url": "https://www.zara.com/fr/fr/gardenia-edp-90-ml--3-04-fl--oz---p20120824.html",
       "reason": "missing_or_broken_product_image",
-      "url_status": 200
+      "url_status": 403
     },
     "Gentle Fluidity Silver|Maison Francis Kurkdjian": {
       "active": true,
@@ -1214,10 +1216,11 @@
       "url_status": 200
     },
     "Gingembre Rouge Eau Parfumée Bienfaisante|Roger&Gallet": {
-      "active": true,
+      "active": false,
       "final_url": "https://fr.roger-gallet.com/p/RG1003021WW/rg1003021ww-gingembre-rouge-eau-parfumee-bienfaisante-100-ml",
-      "image_status": "ok",
+      "image_status": "missing_or_broken",
       "official_url": "https://fr.roger-gallet.com/p/RG1003021WW/rg1003021ww-gingembre-rouge-eau-parfumee-bienfaisante-100-ml",
+      "reason": "missing_or_broken_product_image",
       "url_status": 200
     },
     "Grand Soir|Maison Francis Kurkdjian": {
@@ -1260,7 +1263,7 @@
       "final_url": "https://www.dior.com/fr_fr/beauty/products/gris-dior-esprit-de-parfum-Y0997181.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/gris-dior-esprit-de-parfum-Y0997181.html",
-      "url_status": 200
+      "url_status": 403
     },
     "Gucci Bloom Eau de Parfum|Gucci": {
       "active": true,
@@ -1343,21 +1346,21 @@
       "final_url": "https://www.dior.com/fr_fr/beauty/products/holy-peony-Y0996109.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/holy-peony-Y0996109.html",
-      "url_status": 200
+      "url_status": 403
     },
     "Hypnotic Poison Eau de Toilette|Dior": {
       "active": true,
       "final_url": "https://www.dior.com/fr_fr/beauty/products/hypnotic-poison-eau-de-toilette-Y0063401.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/hypnotic-poison-eau-de-toilette-Y0063401.html",
-      "url_status": 200
+      "url_status": 403
     },
     "Hypnotic Poison|Dior": {
       "active": true,
       "final_url": "https://www.dior.com/fr_fr/beauty/products/hypnotic-poison-eau-de-toilette-Y0063401.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/hypnotic-poison-eau-de-toilette-Y0063401.html",
-      "url_status": 200
+      "url_status": 403
     },
     "Idôle Eau de Parfum|Lancôme": {
       "active": false,
@@ -1394,28 +1397,28 @@
       "final_url": "https://www.dior.com/fr_fr/beauty/products/jadore-eau-de-parfum-Y0998031.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/jadore-eau-de-parfum-Y0998031.html",
-      "url_status": 200
+      "url_status": 403
     },
     "Jadore|Dior": {
       "active": true,
       "final_url": "https://www.dior.com/fr_fr/beauty/products/jadore-eau-de-toilette-roller-pearl-Y0996038.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/jadore-eau-de-toilette-roller-pearl-Y0996038.html",
-      "url_status": 200
+      "url_status": 403
     },
     "Jasmin Des Anges Esprit De|Dior": {
       "active": true,
       "final_url": "https://www.dior.com/fr_fr/beauty/products/jasmin-des-anges-esprit-de-parfum-Y0000268.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/jasmin-des-anges-esprit-de-parfum-Y0000268.html",
-      "url_status": 200
+      "url_status": 403
     },
     "Jasmin Des Anges|Dior": {
       "active": true,
       "final_url": "https://www.dior.com/fr_fr/beauty/products/jasmin-des-anges-Y0742427.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/jasmin-des-anges-Y0742427.html",
-      "url_status": 200
+      "url_status": 403
     },
     "Jazz Club|Maison Margiela": {
       "active": false,
@@ -1474,7 +1477,7 @@
       "final_url": "https://www.dior.com/fr_fr/beauty/products/joy-de-dior-Y0996027.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/joy-de-dior-Y0996027.html",
-      "url_status": 200
+      "url_status": 403
     },
     "K by Dolce&Gabbana Eau de Parfum|Dolce&Gabbana": {
       "active": false,
@@ -1587,7 +1590,7 @@
       "final_url": "https://www.dior.com/fr_fr/beauty/products/la-palette-du-parfumeur-Y0000408.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/la-palette-du-parfumeur-Y0000408.html",
-      "url_status": 200
+      "url_status": 403
     },
     "La Pausa|Chanel": {
       "active": true,
@@ -1921,7 +1924,7 @@
     "Lost Cherry|Tom Ford": {
       "active": true,
       "final_url": "https://www.tomfordbeauty.com/products/lost-cherry-eau-de-parfum",
-      "image_status": "repaired_from_official_page",
+      "image_status": "ok",
       "official_url": "https://www.tomfordbeauty.com/products/lost-cherry-eau-de-parfum",
       "url_status": 200
     },
@@ -1938,14 +1941,14 @@
       "final_url": "https://www.dior.com/fr_fr/beauty/products/lucky-esprit-de-parfum-Y0997185.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/lucky-esprit-de-parfum-Y0997185.html",
-      "url_status": 200
+      "url_status": 403
     },
     "Lucky|Dior": {
       "active": true,
       "final_url": "https://www.dior.com/fr_fr/beauty/products/lucky-Y0750427.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/lucky-Y0750427.html",
-      "url_status": 200
+      "url_status": 403
     },
     "Luna Rossa Black|Prada": {
       "active": false,
@@ -1982,21 +1985,21 @@
       "final_url": "https://www.dior.com/fr_fr/beauty/products/miss-dior-blooming-bouquet-mini-miss-parfum-solide-Y0997138.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/miss-dior-blooming-bouquet-mini-miss-parfum-solide-Y0997138.html",
-      "url_status": 200
+      "url_status": 403
     },
     "Miss Dior Eau de Parfum|Dior": {
       "active": true,
       "final_url": "https://www.dior.com/fr_fr/beauty/products/miss-dior-eau-de-parfum-Y0000393.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/miss-dior-eau-de-parfum-Y0000393.html",
-      "url_status": 200
+      "url_status": 403
     },
     "Miss Dior|Dior": {
       "active": true,
       "final_url": "https://www.dior.com/fr_fr/beauty/products/miss-dior-extrait-de-parfum-original-Y0862150.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/miss-dior-extrait-de-parfum-original-Y0862150.html",
-      "url_status": 200
+      "url_status": 403
     },
     "Mojave Ghost|Byredo": {
       "active": true,
@@ -2025,7 +2028,7 @@
       "final_url": "https://www.dior.com/fr_fr/beauty/products/musc-elixir-precieux-Y0046330.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/musc-elixir-precieux-Y0046330.html",
-      "url_status": 200
+      "url_status": 403
     },
     "Musc Ravageur|Frédéric Malle": {
       "active": true,
@@ -2224,14 +2227,14 @@
       "final_url": "https://www.dior.com/fr_fr/beauty/products/oud-elixir-precieux-Y0046130.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/oud-elixir-precieux-Y0046130.html",
-      "url_status": 200
+      "url_status": 403
     },
     "Oud Ispahan Esprit De|Dior": {
       "active": true,
       "final_url": "https://www.dior.com/fr_fr/beauty/products/oud-ispahan-esprit-de-parfum-Y0997183.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/oud-ispahan-esprit-de-parfum-Y0997183.html",
-      "url_status": 200
+      "url_status": 403
     },
     "Oud Satin Mood|Maison Francis Kurkdjian": {
       "active": true,
@@ -2249,17 +2252,17 @@
     },
     "Palette Du|Dior": {
       "active": true,
-      "final_url": "https://www.dior.com/fr_fr/beauty/products/la-palette-du-parfumeur-Y0000085.html",
+      "final_url": "https://www.dior.com/fr_fr/beauty/products/palette-du-parfumeur-Y0000085.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/palette-du-parfumeur-Y0000085.html",
-      "url_status": 200
+      "url_status": 403
     },
     "Palette Florale Du|Dior": {
       "active": true,
-      "final_url": "https://www.dior.com/fr_fr/beauty/products/la-palette-florale-du-parfumeur-Y0000146.html",
+      "final_url": "https://www.dior.com/fr_fr/beauty/products/palette-florale-du-parfumeur-Y0000146.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/palette-florale-du-parfumeur-Y0000146.html",
-      "url_status": 200
+      "url_status": 403
     },
     "Paradoxe Eau de Parfum|Prada": {
       "active": false,
@@ -2330,7 +2333,7 @@
       "final_url": "https://www.dior.com/fr_fr/beauty/products/patchouli-elixir-precieux-Y0997037.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/patchouli-elixir-precieux-Y0997037.html",
-      "url_status": 200
+      "url_status": 403
     },
     "Pegasus|Parfums de Marly": {
       "active": true,
@@ -2365,7 +2368,7 @@
       "final_url": "https://www.dior.com/fr_fr/beauty/products/poison-girl-Y0763220.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/poison-girl-Y0763220.html",
-      "url_status": 200
+      "url_status": 403
     },
     "Pour Monsieur|Chanel": {
       "active": true,
@@ -2387,7 +2390,7 @@
       "final_url": "https://www.dior.com/fr_fr/beauty/products/purple-oud-Y0786427.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/purple-oud-Y0786427.html",
-      "url_status": 200
+      "url_status": 403
     },
     "Radical Rose Extrait de Parfum|Matière Première": {
       "active": true,
@@ -2398,11 +2401,11 @@
     },
     "Red Temptation|Zara": {
       "active": false,
-      "final_url": "https://www.zara.com/fr/fr/z-nos-boutiques-st1404.html",
+      "final_url": "https://www.zara.com/fr/fr/parfums-l1404.html",
       "image_status": "missing_or_broken",
       "official_url": "https://www.zara.com/fr/fr/parfums-l1404.html",
       "reason": "missing_or_broken_product_image",
-      "url_status": 200
+      "url_status": 403
     },
     "Reflection Man|Amouage": {
       "active": true,
@@ -2413,11 +2416,11 @@
     },
     "Rich Warm Addictive|Zara": {
       "active": false,
-      "final_url": "https://www.zara.com/fr/fr/z-nos-boutiques-st1404.html",
+      "final_url": "https://www.zara.com/fr/fr/parfums-l1404.html",
       "image_status": "missing_or_broken",
       "official_url": "https://www.zara.com/fr/fr/parfums-l1404.html",
       "reason": "missing_or_broken_product_image",
-      "url_status": 200
+      "url_status": 403
     },
     "Rocabar|Hermès": {
       "active": true,
@@ -2446,7 +2449,7 @@
       "final_url": "https://www.dior.com/fr_fr/beauty/products/rose-kabuki-Y0996013.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/rose-kabuki-Y0996013.html",
-      "url_status": 200
+      "url_status": 403
     },
     "Rouge Hermes|Hermès": {
       "active": true,
@@ -2467,7 +2470,7 @@
       "final_url": "https://www.dior.com/fr_fr/beauty/products/rouge-trafalgar-esprit-de-parfum-Y0997184.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/rouge-trafalgar-esprit-de-parfum-Y0997184.html",
-      "url_status": 200
+      "url_status": 403
     },
     "Rue Cambon|Chanel": {
       "active": true,
@@ -2488,28 +2491,28 @@
       "final_url": "https://www.dior.com/fr_fr/beauty/products/sauvage-eau-de-parfum-C099700027.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/sauvage-eau-de-parfum-C099700027.html",
-      "url_status": 200
+      "url_status": 403
     },
     "Sauvage Elixir|Dior": {
       "active": true,
       "final_url": "https://www.dior.com/fr_fr/beauty/products/sauvage-elixir-E000000932.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/sauvage-elixir-E000000932.html",
-      "url_status": 200
+      "url_status": 403
     },
     "Sauvage Extrait|Dior": {
       "active": true,
       "final_url": "https://www.dior.com/fr_fr/beauty/products/sauvage-extrait-Y0000281.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/sauvage-extrait-Y0000281.html",
-      "url_status": 200
+      "url_status": 403
     },
     "Sauvage|Dior": {
       "active": true,
       "final_url": "https://www.dior.com/fr_fr/beauty/products/sauvage-parfum-Y0998004.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/sauvage-parfum-Y0998004.html",
-      "url_status": 200
+      "url_status": 403
     },
     "Scandal Pour Homme|Jean Paul Gaultier": {
       "active": false,
@@ -2552,7 +2555,7 @@
       "final_url": "https://www.dior.com/fr_fr/beauty/products/spice-blend-Y0996128.html",
       "image_status": "ok",
       "official_url": "https://www.dior.com/fr_fr/beauty/products/spice-blend-Y0996128.html",
-      "url_status": 200
+      "url_status": 403
     },
     "Spicebomb Extreme|Viktor&Rolf": {
       "active": true,
@@ -2754,7 +2757,7 @@
       "final_url": "https://www.adopt.com/ma-fr/vanille-bourbon-eau-de-parfum-100-ml-3701429828882-ma-fr.html",
       "image_status": "ok",
       "official_url": "https://www.adopt.com/ma-fr/vanille-bourbon-eau-de-parfum-100-ml-3701429828882-ma-fr.html",
-      "url_status": 200
+      "url_status": 503
     },
     "Vanille|Solinotes": {
       "active": true,
@@ -2776,7 +2779,7 @@
       "image_status": "missing_or_broken",
       "official_url": "https://www.zara.com/fr/fr/vibrant-leather-edp-100-ml--3-4-fl--oz--p20210970.html",
       "reason": "missing_or_broken_product_image",
-      "url_status": 200
+      "url_status": 403
     },
     "Villa Néroli|BDK Parfums": {
       "active": true,
@@ -2838,6 +2841,11 @@
   },
   "total": 394,
   "warnings": [
+    {
+      "key": "Vanille Bourbon|Adopt",
+      "type": "url_http_503",
+      "url": "https://www.adopt.com/ma-fr/vanille-bourbon-eau-de-parfum-100-ml-3701429828882-ma-fr.html"
+    },
     {
       "key": "Gucci Guilty Pour Homme Eau de Toilette|Gucci",
       "type": "url_unreachable",
